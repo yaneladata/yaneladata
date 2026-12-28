@@ -36,11 +36,13 @@ Transformo datos operativos en rentabilidad y eficiencia mediante análisis tran
 * 🚦 [Movilidad Urbana – Integración y Análisis de Datos](https://github.com/yaneladata/movilidad-urbana-productividad-adb): Consolidación de pipelines de datos y análisis exploratorio del transporte urbano en Python para optimizar la asignación de flujos y recursos en la ciudad.
 ---
 
-## 🌟 Valor que Aporto
+## 💡 Valor que Aporto
 
-* **Enfoque de Negocio & Unit Economics:** Traducción de métricas operativas y transaccionales en decisiones accionables para proteger el margen, optimizar la conversión y reducir el churn.
+* **Enfoque de Negocio & Unit Economics:** Traducción de métricas operativas y transaccionales en decisiones accionables para proteger el margen, optimizar la conversión y mejorar la retención.
+* **Calidad y Confiabilidad de los Datos:** Limpieza y validación de datos reales contra fuentes independientes antes de analizarlos, para que cada cifra del informe sea defendible.
 * **Rigor Metodológico & Analítico:** Aplicación de pruebas estadísticas, modelos de cohortes y análisis de embudo para validar hipótesis sin asumir falsas causalidades.
 * **Comunicación Visual & Ejecutiva:** Construcción de dashboards interactivos e informes estratégicos orientados a la toma de decisiones rápidas por parte de líderes de negocio.
+* **Experiencia en Negocio Real:** Siete años dirigiendo mi propio negocio de servicios me permiten entender la operación detrás de los datos: márgenes, costos fijos, temporadas y clientes.
   
 ## 📫 Contacto
 - 💼 **LinkedIn:** [Yanela Hidalgo Suárez](https://www.linkedin.com/in/yanela-hidalgo/) 
