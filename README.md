@@ -13,35 +13,27 @@ Transformo datos operativos en rentabilidad y eficiencia mediante análisis tran
 ## 🚀 Proyectos Principales
 
 ### 💇‍♀️ [Salón de Belleza – Rentabilidad y Demanda](https://github.com/yaneladata/salon-belleza-rentabilidad-y-demanda)
+
 * **Descripción:** Análisis de rentabilidad, punto de equilibrio y demanda de servicios de un salón de belleza en México, con datos reales anonimizados.
-* **Enfoque:** Validación de registros anotados a mano, modelo de datos en constelación y separación de la utilidad del negocio del trabajo del dueño.
+* **Enfoque:** Validación de registros anotados a mano, rentabilidad por servicio y profesional, y separación de la utilidad del negocio del trabajo del dueño.
 * **Entregable:** Informe interactivo de 3 páginas en Power BI + cuadernos de limpieza, modelo y análisis en Python y SQL.
 * **Tecnologías:** Python, SQL, Power BI
-* **Impacto:** Mostró que el 77.8 % de la utilidad depende del trabajo del dueño y que, sin él, el negocio conserva el 4.4 % de lo que factura; identificó la temporada baja, la capacidad libre en uñas y la saturación de los sábados como palancas de mejora.
+* **Impacto:** El 77.8 % de la utilidad depende del trabajo del dueño: sin él, el negocio conserva solo el 4.4 % de lo que factura.
 
+### 📦 [RappiPlus – Análisis de Rentabilidad, Conversión y Retención](https://github.com/yaneladata/rappiplus-analisis-ecommerce)
 
-### 📦 [RappiPlus: Análisis de Rentabilidad, Conversión y Retención](https://github.com/yaneladata/rappiplus-analisis-ecommerce)
-* **Descripción:** : Evaluación de la calidad de los datos, análisis de rentabilidad y margen, identificación de fricciones en el funnel de conversión, estudio de retención por cohortes y validación de una prueba A/B.
-* **Enfoque:** Identificación de margen negativo por productos vendida por debajo de su costo , fuga en pasarela de pago y patrones de retención de usuarios.
-* **Entregable:** Dashboard interactivo en Tableau + Análisis exploratorio y limpieza en Python.
+* **Descripción:** Evaluación de la calidad de los datos, análisis de rentabilidad y margen, identificación de fricciones en el funnel de conversión, estudio de retención por cohortes y validación de una prueba A/B.
+* **Enfoque:** Identificación de margen negativo por productos vendidos por debajo de su costo, fuga en la pasarela de pago y patrones de retención de usuarios.
+* **Entregable:** Dashboard interactivo en Tableau + análisis exploratorio y limpieza en Python.
 * **Tecnologías:** Python, SQL, Tableau
-* **Impacto:** Identificación de $300K USD en pérdidas por margen y 60% de abandono en la fase de pago.
-  
-### 🛍️ [Mercado Libre – Análisis de Conversión y Retención](https://github.com/yaneladata/mercadolibre-embudo-y-retencion)
-* **Descripción:** Análisis del embudo de conversión a nivel geográfico y comportamiento de retención de usuarios.
-* **Enfoque:** Identificación de puntos de fricción en el checkout y optimización de la tasa de conversión.
-* **Entregable:** Informe de análisis ejecutivo con recomendaciones estratégicas + Queries de análisis transaccional.
-* **Tecnologías:** Google Sheets / Excel
-* **Impacto:** Detección de 65.89 puntos porcentuales de abandono en la fase "Agregar al Carrito", priorizando mejoras de conversión.
+* **Impacto:** Identificación de $300K USD en pérdidas por margen y 60 % de abandono en la fase de pago.
+
 ---
 
 ## 📂 Otros Proyectos Destacados
 
-* 🛒 [AndesRetail – Desempeño Comercial Regional](https://github.com/yaneladata/andes-retail-desempeno-comercial): Visualización y análisis de tendencias de consumo en retail regional, con evaluación del rendimiento por categorías y regiones en un dashboard interactivo de Tableau y un pipeline de procesamiento en Python.
-* 📊 **[NovaRetail – Drivers de Comportamiento e Ingreso](https://github.com/yaneladata/novaretail-drivers-comportamiento):** Análisis correlacional multivariable en Python para identificar las variables operativas y de cliente con mayor impacto en el ingreso anual, diferenciando correlación de causalidad.
-* 🧪 **[Experimentos A/B – Optimización Digital](https://github.com/yaneladata/landing-page-experimento-ab):** Diseño, ejecución y evaluación estadística de pruebas A/B en Python para medir el impacto de cambios en la interfaz sobre la tasa de conversión y la experiencia de usuario.
-* 📱 **[Telecomunicaciones – Análisis de Churn](https://github.com/yaneladata/connectatel-comportamiento-telecom):** Modelo exploratorio para la medición de la tasa de abandono de clientes, segmentación por nivel de riesgo y detección de patrones tempranos de cancelación mediante Python.
-* 🚦 **[Movilidad Urbana – Integración y Análisis de Datos](https://github.com/yaneladata/movilidad-urbana-productividad-adb):** Consolidación de pipelines de datos y análisis exploratorio del transporte urbano en Python para optimizar la asignación de flujos y recursos en la ciudad.
+* 📊 [NovaRetail – Drivers de Comportamiento e Ingreso](https://github.com/yaneladata/novaretail-drivers-comportamiento): Análisis correlacional multivariable en Python para identificar las variables operativas y de cliente con mayor impacto en el ingreso anual, diferenciando correlación de causalidad.
+* 🚦 [Movilidad Urbana – Integración y Análisis de Datos](https://github.com/yaneladata/movilidad-urbana-productividad-adb): Consolidación de pipelines de datos y análisis exploratorio del transporte urbano en Python para optimizar la asignación de flujos y recursos en la ciudad.
 ---
 
 ## 🌟 Valor que Aporto
