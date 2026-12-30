@@ -1,6 +1,6 @@
 # 👩‍💻 Yanela Hidalgo Suárez
 <p align="center">
-  <img src="banner.png" alt="Analista de Datos — Transformando Datos en Estrategia" width="100%">
+  <img src="banner_link.png" alt="Analista de Datos — Transformando Datos en Estrategia" width="100%">
 </p>
 
 # 📊 Analista de Datos
