@@ -43,7 +43,7 @@
 
 <img src="salon-dashboard.jpg" alt="Dashboard Power BI Salón de Belleza" width="100%">
 
-**Impacto: el 77.8 % de la utilidad depende del trabajo de la dueña; sin él, el negocio conserva solo el 4.4 % de sus ingresos.**
+**Impacto: el 77.8 % de la utilidad depende del trabajo del dueño; sin él, el negocio conserva solo el 4.4 % de sus ingresos.**
 
 Análisis de rentabilidad, punto de equilibrio y demanda de servicios con datos reales anonimizados. Validación de registros escritos a mano y rentabilidad por servicio y por profesional.
 
